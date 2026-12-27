@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Kamesh Jadaun, mobile developer</title>
+<meta name="claude:search" content="Portfolio website of Kamesh Jadaun, an Android and Flutter developer. Shows four demo apps as case studies with phone screenshots, published apps, experience, awards, and separate sections for employers and freelance clients. Bright yellow and cobalt, with resume downloads.">
+<meta name="description" content="Kamesh Jadaun builds Android and Flutter apps: Bluetooth hardware, audio, payments and healthcare. Open to full-time roles and freelance projects.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rethink+Sans:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <nav class="wrap">
+    <a href="#work">Work</a>
+    <a href="#published">Published apps</a>
+    <a href="#hiring">Hiring</a>
+    <a href="#clients">Freelance</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="wrap intro">
+    <div>
+      <h1>Kamesh Jadaun builds Android and Flutter apps</h1>
+      <p>Eight years of mobile work, from Bluetooth skincare devices and industrial cutting tools to radio streaming and healthcare.</p>
+      <p class="buttons">
+        <a class="button" href="#hiring">I'm hiring</a>
+        <a class="button plain" href="#clients">I need an app built</a>
+      </p>
+    </div>
+    <div class="phones" aria-hidden="true">
+      <img class="phone" src="img/clinic-times.webp" width="560" height="1149" alt="">
+      <img class="phone" src="img/earmark-offline.webp" width="560" height="1214" alt="">
+      <img class="phone" src="img/plainlog-trends.webp" width="560" height="1149" alt="">
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="work" class="wrap">
+    <h2>Four apps you can try and read</h2>
+    <p class="lead">Demo projects from 2026, two in Kotlin and two in Flutter. Each takes on one problem that is hard to get right on a phone. Their brands are made up, and the demos need no account or special hardware. I built them with Claude Code.</p>
+
+    <article class="case rust">
+      <div class="shots">
+        <img class="phone" src="img/earmark-episode.webp" width="560" height="1214" loading="lazy" alt="Earmark playing an episode, with a list of timed summary points">
+        <img class="phone" src="img/earmark-offline.webp" width="560" height="1214" loading="lazy" alt="Earmark in dark mode, waiting for the network">
+      </div>
+      <div>
+        <h3>Earmark</h3>
+        <p class="kind">Podcast player with AI summaries. Android, Kotlin, Compose, Media3</p>
+        <h4>The problem</h4>
+        <p>A listener goes into a tunnel. The audio stops, and the app loses the place or needs a tap to start again.</p>
+        <h4>What I did</h4>
+        <p>The player runs apart from the screens and waits for the network, then carries on from the same second. Google's Gemini turns an episode into key points, and a tap on one jumps to that moment.</p>
+        <h4>How it's checked</h4>
+        <p>A test streams real audio from a local server, cuts the connection and confirms that playback returns to the same place.</p>
+        <a href="https://github.com/KameshJadaun/podcast-summaries-android">Read the code</a>
+      </div>
+    </article>
+
+    <article class="case blue">
+      <div class="shots">
+        <img class="phone" src="img/clinic-services.webp" width="560" height="1149" loading="lazy" alt="Clinic app listing services with prices">
+        <img class="phone" src="img/clinic-declined.webp" width="560" height="1149" loading="lazy" alt="Clinic app after a declined card, with the time still reserved">
+      </div>
+      <div>
+        <h3>Fernwood Clinic</h3>
+        <p class="kind">Appointment booking with payments. Flutter, Bloc, Firebase, Stripe</p>
+        <h4>The problem</h4>
+        <p>Two people pay for the same time, or someone is charged without getting a booking.</p>
+        <h4>What I did</h4>
+        <p>The server holds a time for ten minutes, and only Stripe's signed message confirms it. Declined, repeated and late payments each have a planned ending, including the refund.</p>
+        <h4>How it's checked</h4>
+        <p>17 server tests run against a real database emulator. The demo lets you choose what goes wrong at the payment step.</p>
+        <a href="https://github.com/KameshJadaun/clinic-booking-flutter">Read the code</a>
+      </div>
+    </article>
+
+    <article class="case plum">
+      <div class="shots">
+        <img class="phone" src="img/glowlink-running.webp" width="560" height="1214" loading="lazy" alt="GlowLink running a timed session">
+        <img class="phone" src="img/glowlink-lost.webp" width="560" height="1214" loading="lazy" alt="GlowLink reconnecting after losing the device">
+      </div>
+      <div>
+        <h3>GlowLink</h3>
+        <p class="kind">Bluetooth device controller. Android, Kotlin, Compose, Bluetooth Low Energy</p>
+        <h4>The problem</h4>
+        <p>Bluetooth drops in the middle of a session, and the app and the device disagree about what is running.</p>
+        <h4>What I did</h4>
+        <p>The device decides what is running and the app remembers what you asked for. After each reconnection the two are brought back in line, and the session continues.</p>
+        <h4>How it's checked</h4>
+        <p>A simulated device speaks the same protocol as the real one would, so dropped links and restarts are tested without hardware.</p>
+        <a href="https://github.com/KameshJadaun/glowlink-android">Read the code</a>
+      </div>
+    </article>
+
+    <article class="case indigo">
+      <div class="shots">
+        <img class="phone" src="img/plainlog-trends.webp" width="560" height="1149" loading="lazy" alt="Plainlog chart of headache severity over 30 days">
+        <img class="phone" src="img/plainlog-log.webp" width="560" height="1149" loading="lazy" alt="Plainlog asking how strong a headache is">
+      </div>
+      <div>
+        <h3>Plainlog</h3>
+        <p class="kind">Private symptom diary. Flutter, Bloc, encrypted SQLite</p>
+        <h4>The problem</h4>
+        <p>Health notes are among the most private things on a phone, and most people can't tell where an app sends them.</p>
+        <h4>What I did</h4>
+        <p>Everything stays on the phone in an encrypted database. The Android app has no internet permission at all. Trends and a PDF for the doctor are made on the device.</p>
+        <h4>How it's checked</h4>
+        <p>A test reads the raw file to confirm that it is encrypted, and the build fails if any library asks for internet access.</p>
+        <a href="https://github.com/KameshJadaun/symptom-tracker-flutter">Read the code</a>
+      </div>
+    </article>
+  </section>
+
+  <section id="published" class="band">
+    <div class="wrap">
+      <h2>Published apps I've worked on</h2>
+      <ul class="apps">
+        <li><h3>Faidr</h3><p>Radio streaming that tells music from adverts and DJ talk. My work on it won a High Impact Project Award in 2026.</p><a href="https://play.google.com/store/apps/details?id=com.auddia.cfr">Google Play</a></li>
+        <li><h3>MyOLift</h3><p>Controls a handheld facial skincare device over Bluetooth.</p><a href="https://play.google.com/store/apps/details?id=com.myolift.myoliftqt">Google Play</a></li>
+        <li><h3>Hypertherm Cartridge Reader</h3><p>Reads and exports the data stored in cartridges for metal cutting systems.</p><a href="https://play.google.com/store/apps/details?id=com.hyper_therm">Google Play</a></li>
+        <li><h3>1+1 Cares</h3><p>Connects families with caregivers.</p><a href="https://play.google.com/store/apps/details?id=com.oneplusone">Google Play</a></li>
+        <li><h3>HART</h3><p>Assessment tool for first responders, with forms that administrators build themselves.</p><a href="https://play.google.com/store/apps/details?id=com.hart.lawenforcement.forseti">Google Play</a></li>
+        <li><h3>TD Symptoms Tracker</h3><p>Flutter app where patients log symptoms securely.</p><a href="https://apps.apple.com/in/app/td-symptom-tracker/id1579272497">App Store</a></li>
+      </ul>
+      <p>I also worked on NOMM Social (React Native), Goodtime (events and group calls), Dramaking (video streaming), Mindrazr (habit tracking) and MyIndane (Power Platform).</p>
+    </div>
+  </section>
+
+  <section class="wrap split">
+    <div id="hiring">
+      <h2>For hiring teams</h2>
+      <p>I'm looking for a senior Android or Flutter role. I have led cross-functional teams, moved apps to new architectures and looked after them through their whole life.</p>
+      <dl>
+        <dt>Android</dt><dd>Kotlin, Java, Jetpack Compose, MVVM, Hilt, Room, RxJava</dd>
+        <dt>Cross-platform</dt><dd>Flutter, Dart, Bloc, React Native, TypeScript</dd>
+        <dt>Devices and media</dt><dd>Bluetooth, NFC, audio streaming, Twilio, Agora</dd>
+        <dt>Services</dt><dd>Firebase, Google Maps, Play Billing, Stripe, Razorpay, PayU</dd>
+        <dt>AI</dt><dd>Gemini and OpenAI in apps. Claude Code, Cursor and Copilot for development</dd>
+      </dl>
+      <p class="buttons">
+        <a class="button" href="resume/kamesh-jadaun-android.pdf">Android resume (PDF)</a>
+        <a class="button plain" href="resume/kamesh-jadaun-flutter.pdf">Flutter resume (PDF)</a>
+      </p>
+    </div>
+    <div id="clients">
+      <h2>For freelance clients</h2>
+      <p>I can take an app from idea to store, or join one that already exists. These are the jobs I know best:</p>
+      <ul class="jobs">
+        <li><b>An app for your device.</b> Pairing, control and data over Bluetooth or NFC.</li>
+        <li><b>Bookings and payments.</b> Stripe, Razorpay, PayU or Play Billing, including what happens when a payment fails.</li>
+        <li><b>Audio, video and chat.</b> Streaming, calls and messages.</li>
+        <li><b>Health apps.</b> Tracking, consultations and private data kept private.</li>
+        <li><b>An ageing Android app.</b> Moving it to Kotlin and Compose while it stays in use.</li>
+      </ul>
+      <p>To start, send me what the app should do, who will use it and when you need it.</p>
+      <p class="buttons"><a class="button" href="mailto:kmshjdn8@gmail.com?subject=App%20project">Tell me about your app</a></p>
+    </div>
+  </section>
+
+  <section class="wrap split">
+    <div>
+      <h2>Experience</h2>
+      <ol class="jobline">
+        <li style="--from:35.4%;--long:64.6%"><b>Matellio Inc.</b> Engineer Level 4<span>May 2021 to September 2026</span><i></i></li>
+        <li style="--from:25.3%;--long:10.1%"><b>JPLoft</b> Android Developer<span>July 2020 to May 2021</span><i></i></li>
+        <li style="--from:0%;--long:23.2%"><b>Vertex Plus</b> Android Developer<span>June 2018 to May 2020</span><i></i></li>
+      </ol>
+      <p>B.Tech. in Computer Science, Rajasthan Technical University, 2018</p>
+    </div>
+    <div>
+      <h2>Awards and certificates</h2>
+      <ul class="plainlist">
+        <li><b>High Impact Project Award</b> for Faidr, April 2026</li>
+        <li><b>Star Achiever Award</b>, first quarter 2022-2023</li>
+        <li><b>Challenge Taker Award</b>, 2021-2022</li>
+        <li><b>Rising Star Award</b>, second quarter 2021-2022</li>
+        <li>Google AI Professional</li>
+        <li>Claude in Action</li>
+        <li>Microsoft Power Automate Developer Associate (PL-500)</li>
+        <li>Microsoft Power Platform Fundamentals (PL-900)</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Have a role or a project in mind?</h2>
+    <p class="mail"><a href="mailto:kmshjdn8@gmail.com">kmshjdn8@gmail.com</a></p>
+    <p><a href="https://www.linkedin.com/in/kamesh-singh-jadaun-548261a8">LinkedIn</a> <a href="https://github.com/KameshJadaun">GitHub</a> <span>Jaipur, India</span></p>
+  </div>
+</footer>
+
+</body>
+</html>
