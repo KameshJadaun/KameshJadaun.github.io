@@ -69,6 +69,9 @@ nav a:hover { text-decoration: underline; }
 .apps p { margin: 6px 0 8px; flex: 1; }
 .apps a { padding-block: 8px; font-weight: 600; align-self: start; }
 
+.apps .more { grid-column: span 2; }
+.stores { display: flex; flex-wrap: wrap; gap: 0 20px; }
+
 .split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px clamp(32px, 6vw, 88px); }
 .split + .split { padding-top: 0; }
 dl { display: grid; grid-template-columns: 9.5em minmax(0, 1fr); gap: 0 16px; margin: 20px 0; }
@@ -94,6 +97,7 @@ footer p { display: flex; flex-wrap: wrap; gap: 4px 24px; }
   .case:nth-of-type(even) .shots { order: 0; }
   .shots { height: min(100vw, 520px); }
   .apps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .apps .more { grid-column: auto; }
 }
 @media (max-width: 520px) {
   body { font-size: 16px; }
