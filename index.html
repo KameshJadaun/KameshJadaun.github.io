@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width">
 <title>Kamesh Jadaun, mobile developer</title>
-<meta name="claude:search" content="Portfolio website of Kamesh Jadaun, an Android and Flutter developer. Shows four demo apps as case studies with phone screenshots, published apps, experience, awards, and separate sections for employers and freelance clients. Bright yellow and cobalt, with resume downloads.">
-<meta name="description" content="Kamesh Jadaun builds Android and Flutter apps: Bluetooth hardware, audio, payments and healthcare. Open to full-time roles and freelance projects.">
+<meta name="claude:search" content="Portfolio website of Kamesh Jadaun, an Android, Flutter and React Native developer. Shows three apps on Google Play and four demo apps as case studies with phone screenshots, other apps, experience, awards, and separate sections for employers and freelance clients. Bright yellow and cobalt, with resume downloads.">
+<meta name="description" content="Kamesh Jadaun builds Android, Flutter and React Native apps: Bluetooth hardware, audio, payments and healthcare. Open to full-time roles and freelance projects.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rethink+Sans:wght@400;600;800&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -13,15 +13,16 @@
 
 <header class="hero">
   <nav class="wrap">
-    <a href="#work">Work</a>
-    <a href="#published">Published apps</a>
+    <a href="#own">My apps</a>
+    <a href="#work">Demos</a>
+    <a href="#published">Other apps</a>
     <a href="#hiring">Hiring</a>
     <a href="#clients">Freelance</a>
     <a href="#contact">Contact</a>
   </nav>
   <div class="wrap intro">
     <div>
-      <h1>Kamesh Jadaun builds Android and Flutter apps</h1>
+      <h1>Kamesh Jadaun builds Android, Flutter and React Native apps</h1>
       <p>Eight years of mobile work, from Bluetooth skincare devices and industrial cutting tools to radio streaming and healthcare.</p>
       <p class="buttons">
         <a class="button" href="#hiring">I'm hiring</a>
@@ -37,9 +38,66 @@
 </header>
 
 <main>
-  <section id="work" class="wrap">
-    <h2>Four apps you can try and read</h2>
-    <p class="lead">Demo projects from 2026, two in Kotlin and two in Flutter. Each takes on one problem that is hard to get right on a phone. Their brands are made up, and the demos need no account or special hardware. I built them with Claude Code.</p>
+  <section id="own" class="wrap">
+    <h2>My own apps on Google Play</h2>
+    <p class="lead">Three apps I publish myself, free to install. I built Notewell and Skywell with Claude Code.</p>
+
+    <article class="case saffron">
+      <div class="shots">
+        <img class="phone" src="img/gita-verses.webp" width="560" height="1213" loading="lazy" alt="Bhagavad Gita app listing the first verses of chapter 1 in Sanskrit">
+        <img class="phone" src="img/gita-verse.webp" width="560" height="1213" loading="lazy" alt="Bhagavad Gita app showing one verse with its Hindi translation and explanation">
+      </div>
+      <div>
+        <h3>Bhagavad Gita: Wisdom Unfold</h3>
+        <p class="kind">Scripture reader in Hindi, Sanskrit and English. Android</p>
+        <h4>What it does</h4>
+        <p>Opens the Gita chapter by chapter and verse by verse. Each verse has its translation and a longer explanation underneath, and arrows lead to the next one.</p>
+        <h4>Who uses it</h4>
+        <p>It has passed 5,000 downloads, with a rating of 4.7 stars from about 100 reviews in December 2026.</p>
+        <a href="https://play.google.com/store/apps/details?id=com.kj_bagwatgeeta">Get it on Google Play</a>
+      </div>
+    </article>
+
+    <article class="case sky">
+      <div class="shots">
+        <img class="phone" src="img/notewell-notes.webp" width="560" height="1214" loading="lazy" alt="Notewell list of pinned and recent notes">
+        <img class="phone" src="img/notewell-editor.webp" width="560" height="1214" loading="lazy" alt="Notewell trip note with a photo, a checklist and a budget table">
+      </div>
+      <div>
+        <h3>Notewell</h3>
+        <p class="kind">Notes and checklists. Android, Kotlin, Compose, Room, Firebase</p>
+        <h4>What it does</h4>
+        <p>Keeps checklists, tables, photos, scanned documents and drawings in one note. Private notes open with a fingerprint, face or screen lock.</p>
+        <h4>How it works</h4>
+        <p>Notes are saved on the phone first, so everything works offline and without an account. Signing in with Google backs them up and keeps other Android devices in step.</p>
+        <h4>How it's checked</h4>
+        <p>Tests cover two devices changing the same note. Edits are merged paragraph by paragraph, and if they clash both versions are kept.</p>
+        <a href="https://play.google.com/store/apps/details?id=com.notewell.notes_app">Get it on Google Play</a>
+      </div>
+    </article>
+
+    <article class="case sage">
+      <div class="shots">
+        <img class="phone" src="img/skywell-today.webp" width="560" height="1214" loading="lazy" alt="Skywell suggesting a jacket for a 21 degree day in Jaipur">
+        <img class="phone" src="img/skywell-rain.webp" width="560" height="1214" loading="lazy" alt="Skywell at night suggesting an umbrella for rain in London">
+      </div>
+      <div>
+        <h3>Skywell</h3>
+        <p class="kind">Weather app that tells you what to wear. Android, Kotlin, Compose, Room</p>
+        <h4>What it does</h4>
+        <p>Answers one question first: jacket, umbrella or hat? The hours, the week, air quality, rain and wind follow below.</p>
+        <h4>How it works</h4>
+        <p>Six field notebook themes change with the weather, and Home screen widgets come in six shapes. The last forecast stays readable offline, and only an approximate location is used.</p>
+        <h4>How it's checked</h4>
+        <p>Tests cover the clothing advice, the forecast data and the widgets, and take pictures of the screens on phones, tablets and foldables.</p>
+        <a href="https://play.google.com/store/apps/details?id=com.skywell.weather">Get it on Google Play</a>
+      </div>
+    </article>
+  </section>
+
+  <section id="work" class="wrap follow">
+    <h2>Four demo projects you can read</h2>
+    <p class="lead">Made in 2026, two in Kotlin and two in Flutter. Each takes on one problem that is hard to get right on a phone. Their brands are made up, and the demos need no account or special hardware. I built them with Claude Code.</p>
 
     <article class="case rust">
       <div class="shots">
@@ -116,17 +174,17 @@
 
   <section id="published" class="band">
     <div class="wrap">
-      <h2>Published apps I've built or worked on</h2>
+      <h2>Other apps I've built or worked on</h2>
       <ul class="apps">
-        <li><h3>Bhagavad Gita: Wisdom Unfold</h3><p>My own app, with more than 5,000 downloads. Read the Gita by chapter and verse, with translations.</p><a href="https://play.google.com/store/apps/details?id=com.kj_bagwatgeeta">Google Play</a></li>
         <li><h3>Faidr</h3><p>Radio streaming that tells music from adverts and DJ talk. My work on it won a High Impact Project Award in 2026.</p><a href="https://play.google.com/store/apps/details?id=com.auddia.cfr">Google Play</a></li>
         <li><h3>Mindrazr</h3><p>Workplace wellbeing app with guided sessions, focus timers and habit tracking. I built the complete Flutter app for Android and iOS.</p><span class="stores"><a href="https://play.google.com/store/apps/details?id=com.mindrazr">Google Play</a> <a href="https://apps.apple.com/us/app/mindrazr/id1189234420">App Store</a></span></li>
         <li><h3>MyOLift</h3><p>Controls a handheld facial skincare device over Bluetooth.</p><a href="https://play.google.com/store/apps/details?id=com.myolift.myoliftqt">Google Play</a></li>
         <li><h3>Hypertherm Cartridge Reader</h3><p>Reads and exports the data stored in cartridges for metal cutting systems.</p><a href="https://play.google.com/store/apps/details?id=com.hyper_therm">Google Play</a></li>
         <li><h3>1+1 Cares</h3><p>Connects families with caregivers.</p><a href="https://play.google.com/store/apps/details?id=com.oneplusone">Google Play</a></li>
         <li><h3>HART</h3><p>Assessment tool for first responders, with forms that administrators build themselves.</p><a href="https://play.google.com/store/apps/details?id=com.hart.lawenforcement.forseti">Google Play</a></li>
+        <li><h3>NOMM Social</h3><p>React Native social app with stories, posts, chats, audio and video calls, and dating.</p></li>
         <li><h3>TD Symptoms Tracker</h3><p>Flutter app where patients log symptoms securely.</p><a href="https://apps.apple.com/in/app/td-symptom-tracker/id1579272497">App Store</a></li>
-        <li class="more"><h3>More apps</h3><p>NOMM Social (React Native), Goodtime (events and group calls), Dramaking (video streaming) and MyIndane (Power Platform).</p></li>
+        <li class="more"><h3>More apps</h3><p>Goodtime (events and group calls), Dramaking (video streaming) and MyIndane (Power Platform).</p></li>
       </ul>
     </div>
   </section>
@@ -134,10 +192,11 @@
   <section class="wrap split">
     <div id="hiring">
       <h2>For hiring teams</h2>
-      <p>I'm looking for a senior Android or Flutter role. I have led cross-functional teams, moved apps to new architectures and looked after them through their whole life.</p>
+      <p>I'm looking for a senior Android, Flutter or React Native role. I have led cross-functional teams, moved apps to new architectures and looked after them through their whole life.</p>
       <dl>
         <dt>Android</dt><dd>Kotlin, Java, Jetpack Compose, MVVM, Hilt, Room, RxJava</dd>
-        <dt>Cross-platform</dt><dd>Flutter, Dart, Bloc, React Native, TypeScript</dd>
+        <dt>Flutter</dt><dd>Flutter, Dart, Bloc</dd>
+        <dt>React Native</dt><dd>React Native, JavaScript, TypeScript</dd>
         <dt>Devices and media</dt><dd>Bluetooth, NFC, audio streaming, Twilio, Agora</dd>
         <dt>Services</dt><dd>Firebase, Google Maps, Play Billing, Stripe, Razorpay, PayU</dd>
         <dt>AI</dt><dd>Gemini and OpenAI in apps. Claude Code, Cursor and Copilot for development</dd>
@@ -152,6 +211,7 @@
       <p>I can take an app from idea to store, or join one that already exists. These are the jobs I know best:</p>
       <ul class="jobs">
         <li><b>An app for your device.</b> Pairing, control and data over Bluetooth or NFC.</li>
+        <li><b>One app for Android and iOS.</b> Built in Flutter or React Native from a single codebase.</li>
         <li><b>Bookings and payments.</b> Stripe, Razorpay, PayU or Play Billing, including what happens when a payment fails.</li>
         <li><b>Audio, video and chat.</b> Streaming, calls and messages.</li>
         <li><b>Health apps.</b> Tracking, consultations and private data kept private.</li>

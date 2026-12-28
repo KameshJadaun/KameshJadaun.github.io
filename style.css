@@ -62,6 +62,10 @@ nav a:hover { text-decoration: underline; }
 .blue .shots { background: #7db4e8; }
 .plum .shots { background: #9fd3c2; }
 .indigo .shots { background: #8f9bf0; }
+.saffron .shots { background: #f3b27a; }
+.sky .shots { background: #8fd3e3; }
+.sage .shots { background: #8fae9b; }
+.follow { padding-top: 0; }
 
 .band { background: var(--band); }
 .apps { list-style: none; margin: 32px 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 40px; }
