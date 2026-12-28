@@ -65,6 +65,9 @@ nav a:hover { text-decoration: underline; }
 .saffron .shots { background: #f3b27a; }
 .sky .shots { background: #8fd3e3; }
 .sage .shots { background: #8fae9b; }
+.strip { grid-column: 1 / -1; list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px; }
+.strip img { width: 100%; border-radius: 14px; }
+.strip:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
 .follow { padding-top: 0; }
 
 .band { background: var(--band); }
@@ -99,6 +102,8 @@ footer p { display: flex; flex-wrap: wrap; gap: 4px 24px; }
   .case, .split { grid-template-columns: minmax(0, 1fr); }
   .case:nth-of-type(even) .shots { order: 0; }
   .shots { height: min(100vw, 520px); }
+  .strip { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 200px; overflow-x: auto; scroll-snap-type: x proximity; padding-bottom: 12px; }
+  .strip li { scroll-snap-align: start; }
   .apps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .apps .more { grid-column: 1 / -1; }
 }
